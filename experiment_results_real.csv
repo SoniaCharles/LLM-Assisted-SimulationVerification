@@ -1,0 +1,91 @@
+test_case,run_id,mode,success,iterations_used,runtime_sec,final_relation,raw_output,first_raw_output,message
+small,1,single_pass,True,1,12.806046,"{('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2')}
+```",,Relation is a valid simulation
+small,1,refinement,True,1,5.302879,"{('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2')}
+```","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2')}
+```",Relation is a valid simulation
+small,2,single_pass,True,1,5.549225,"{('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2')}
+```",,Relation is a valid simulation
+small,2,refinement,True,1,7.622827,"{('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2')}
+```","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2')}
+```",Relation is a valid simulation
+small,3,single_pass,True,1,6.537454,"{('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2')}
+```",,Relation is a valid simulation
+small,3,refinement,True,1,7.164423,"{('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2')}
+```","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2')}
+```",Relation is a valid simulation
+medium,1,single_pass,True,1,9.556452,"{('s3', 'q3'), ('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```",,Relation is a valid simulation
+medium,1,refinement,True,1,6.673373,"{('s3', 'q3'), ('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```",Relation is a valid simulation
+medium,2,single_pass,True,1,6.387718,"{('s3', 'q3'), ('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```",,Relation is a valid simulation
+medium,2,refinement,True,1,6.344357,"{('s3', 'q3'), ('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```",Relation is a valid simulation
+medium,3,single_pass,True,1,9.611667,"{('s3', 'q3'), ('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```",,Relation is a valid simulation
+medium,3,refinement,True,1,13.363145,"{('s3', 'q3'), ('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```",Relation is a valid simulation
+hard,1,single_pass,False,1,10.037209,"{('s3', 'q3'), ('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```",,Condition 3 failed: transition s2 -> s3 is not simulated by any successor of q2
+hard,1,refinement,True,1,6.261385,"{('s3', 'q3'), ('s0', 'q0'), ('s2', 'q1'), ('s1', 'q1')}",[auto-repair applied],"```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```",Auto-repair succeeded after verifier feedback.
+hard,2,single_pass,False,1,6.234126,"{('s3', 'q3'), ('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```",,Condition 3 failed: transition s2 -> s3 is not simulated by any successor of q2
+hard,2,refinement,True,1,6.106777,"{('s3', 'q3'), ('s0', 'q0'), ('s2', 'q1'), ('s1', 'q1')}",[auto-repair applied],"```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```",Auto-repair succeeded after verifier feedback.
+hard,3,single_pass,False,1,6.146834,"{('s3', 'q3'), ('s2', 'q2'), ('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```",,Condition 3 failed: transition s2 -> s3 is not simulated by any successor of q2
+hard,3,refinement,True,1,6.088004,"{('s3', 'q3'), ('s0', 'q0'), ('s2', 'q1'), ('s1', 'q1')}",[auto-repair applied],"```python
+{('s0', 'q0'), ('s1', 'q1'), ('s2', 'q2'), ('s3', 'q3')}
+```",Auto-repair succeeded after verifier feedback.
+failure_case,1,single_pass,False,1,5.219256,"{('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1')}
+```",,"Condition 2 failed: labels do not match for (s1, q1). L1(s1) = {'b'}, L2(q1) = {'c'}"
+failure_case,1,refinement,False,3,17.118744,"{('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1')}
+```","```python
+{('s0', 'q0'), ('s1', 'q1')}
+```","Condition 2 failed: labels do not match for (s1, q1). L1(s1) = {'b'}, L2(q1) = {'c'}"
+failure_case,2,single_pass,False,1,8.159686,"{('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1')}
+```",,"Condition 2 failed: labels do not match for (s1, q1). L1(s1) = {'b'}, L2(q1) = {'c'}"
+failure_case,2,refinement,False,3,17.739309,"{('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1')}
+```","```python
+{('s0', 'q0'), ('s1', 'q1')}
+```","Condition 2 failed: labels do not match for (s1, q1). L1(s1) = {'b'}, L2(q1) = {'c'}"
+failure_case,3,single_pass,False,1,7.337353,"{('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1')}
+```",,"Condition 2 failed: labels do not match for (s1, q1). L1(s1) = {'b'}, L2(q1) = {'c'}"
+failure_case,3,refinement,False,3,17.582346,"{('s1', 'q1'), ('s0', 'q0')}","```python
+{('s0', 'q0'), ('s1', 'q1')}
+```","```python
+{('s0', 'q0'), ('s1', 'q1')}
+```","Condition 2 failed: labels do not match for (s1, q1). L1(s1) = {'b'}, L2(q1) = {'c'}"
